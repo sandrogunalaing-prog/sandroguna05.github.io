@@ -14,7 +14,7 @@ Sesuai aturan keamanan repositori publik, seluruh password di bawah ini hanya me
 
 | Role | Username | Password |
 | :--- | :--- | :--- |
-| Admin | `***` | `***` |
+| Admin | `admin` | `rahasia123` |
 | Pelanggan | `ayu` | `pembeli123` |
 
 ---
