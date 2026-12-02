@@ -14,9 +14,8 @@ Sesuai aturan keamanan repositori publik, seluruh password di bawah ini hanya me
 
 | Role | Username | Password |
 | :--- | :--- | :--- |
-| Pemilik / Mahasiswa | `***` | `***` |
 | Admin | `***` | `***` |
-| Pelanggan | `***` | `***` |
+| Pelanggan | `ayu` | `pembeli123` |
 
 ---
 
