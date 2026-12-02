@@ -1,4 +1,4 @@
-# Pertemuan6 — Mini Toko dengan Login dan Keranjang Belanja
+# Pertemuan6
 
 Aplikasi web **Mini Toko Periferal PC (BaliTech Peripheral)** berbasis PHP yang mengimplementasikan sistem autentikasi pengguna menggunakan `password_hash()` dan `password_verify()`, manajemen keranjang belanja berbasis `$_SESSION`, pola *Post/Redirect/Get (PRG)*, *flash message*, serta fitur *"Ingat username"* menggunakan *Cookie*.
 
